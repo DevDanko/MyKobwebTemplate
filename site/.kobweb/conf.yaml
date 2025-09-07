@@ -1,0 +1,14 @@
+site:
+  title: "MyTemplate"
+
+server:
+  files:
+    dev:
+      contentRoot: "build/processedResources/js/main/public"
+      script: "build/kotlin-webpack/js/developmentExecutable/mytemplate.js"
+      api: "build/libs/mytemplate.jar"
+    prod:
+      script: "build/kotlin-webpack/js/productionExecutable/mytemplate.js"
+      siteRoot: ".kobweb/site"
+
+  port: 8080
